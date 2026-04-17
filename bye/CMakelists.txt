@@ -1,0 +1,11 @@
+cmake_minimum_required(VERSION 4.3)
+project(bye CXX)
+
+add_library(bye STATIC
+    inc/Bye.h
+    src/Bye.cpp
+)
+target_include_directories(bye PUBLIC inc)
+
+set_target_properties(bye PROPERTIES PUBLIC_HEADER "inc/Bye.h")
+install(TARGETS bye)
