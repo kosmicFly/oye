@@ -1,17 +1,21 @@
 #include "Hola.h"
+#include "Bye.h"
 
 #include <iostream>
 
 int main()
 {
-    Blah::Hola oye;
+    Blah::Hola hola;
+    Blah::Bye bye;
 
     for (unsigned int i = 0; i < 20u; ++i)
     {
-        oye.Print();
-        if (i % 5u == 0 && i != 0)
+        hola.Print();
+        bye.Print();
+        if (i % 10u == 0 && i != 0)
         {
-            oye.Reset();
+            hola.Reset();
+            bye.Reset();
         }
     }
 
