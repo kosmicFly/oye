@@ -3,8 +3,6 @@ project(oye CXX)
 
 find_package(hola REQUIRED)
 
-add_subdirectory(bye)
-
 add_executable(oye Oye.cpp)
 target_link_libraries(oye hola::hola bye)
 

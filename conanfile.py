@@ -6,10 +6,10 @@ class Recipe(ConanFile):
     generators = "CMakeToolchain", "CMakeDeps"
     requires = "hola/0.1.0@yo"
 
-    def build(self):
-        cmake = CMake(self)
-        cmake.configure()
-        cmake.build()
+    #def build(self):
+    #    cmake = CMake(self)
+    #    cmake.configure()
+    #    #cmake.build()
 
     def layout(self):
         cmake_layout(self)

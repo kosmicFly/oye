@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 4.3)
+project(root CXX)
+
+add_subdirectory(bye)
+add_subdirectory(oye)
